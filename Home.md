@@ -18,7 +18,7 @@ Para los **responsables de compras de las empresas clientes** (venta B2B), que n
 - [Guía de uso](Guía-de-uso)
 
 ## Enlaces del proyecto
-- 📋 [Tablero del proyecto (Project)](https://github.com/users/JoaqH-cpu/projects/N)
+- 📋 [Tablero del proyecto (Project)](https://github.com/users/JoaqH-cpu/projects/1)
 - 🏷️ [Versiones publicadas (Releases)](https://github.com/JoaqH-cpu/Practica-Evaluable/releases)
 - 💻 [Repositorio](https://github.com/JoaqH-cpu/Practica-Evaluable)
 
